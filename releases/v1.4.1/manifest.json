@@ -1,0 +1,28 @@
+{
+  "project": "X Project Test Center",
+  "version": "1.4.1",
+  "release_date": "2026-12-18",
+  "status": "historical",
+  "full_package": {
+    "name": "全平台-v1.4.1.zip",
+    "bytes": 730181478,
+    "sha256": "0b2ca8fb2793707d37e6476d61c03f4b210a5618f1dfaf03e8cea8d31cbb111e",
+    "asset_policy": "historical checksum only; superseded by v1.4.2"
+  },
+  "portal_package": {
+    "name": "portal-v1.4.1.zip",
+    "bytes": 6484948,
+    "sha256": "c93567b93dc9e39c51114552ced4896a9bf9d17b7be2f29bedf47f298ad7d65d",
+    "manifest": "portal-v1.4.1.manifest.json",
+    "manifest_sha256": "da0a6559a8656ac5cc701f2d00fd02073fe82bcb8a619cffe943e6891f72e3dd"
+  },
+  "validation": {
+    "integration_checks": 20,
+    "browser_workflows": "10/10",
+    "shell_report_delivery": "23/23",
+    "camera_bridge": "40/40",
+    "robot_preview_checks": 12,
+    "guide_screenshot_checks": "9 passed; 5 updated"
+  },
+  "source": "D:\\知识库\\X\\全平台-v1.4.1.zip"
+}
