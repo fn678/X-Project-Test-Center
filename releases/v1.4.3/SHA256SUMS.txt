@@ -1,1 +1,2 @@
 f3dcb95a70cd9425137c5c33e5a7d5df6fc8703b1618fe8a57fff396d1af4acf  全平台-v1.4.3.zip
+5d805d5bc16a2e2535270cd950d0b7741dc64864541e82cab97e1ac91eed0cf1  全平台-v1.4.3.manifest.json
