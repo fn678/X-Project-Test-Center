@@ -1,9 +1,12 @@
 {
   "version": "1.4.4",
-  "created_at": "2026-12-21T06:32:56.971646+00:00",
-  "archive": "全平台-v1.4.4.zip",
-  "sha256": "4d12c36a0655a7b74fe6418d649857c63ff948c41074470ca0f77c941e546efd",
-  "bytes": 740406789,
+  "date": "2026-12-21",
+  "language_default": "zh",
+  "language_switcher": "existing",
+  "archive_root": "全平台",
+  "archive": "全平台-v1.4.4-中文.zip",
+  "bytes": 740422939,
+  "sha256": "9d7f6e4f61b828766f731a7b07b28f45aa22085e2fedccb2c16654cd2731b9bc",
   "files": {
     ".gitignore": {
       "bytes": 134,
@@ -26,12 +29,12 @@
       "sha256": "bd2a2fd2c5a5fca5a01a35f92f1c679035197aaa667cba10531d989e58aea8b3"
     },
     "新手指导手册.html": {
-      "bytes": 70783,
-      "sha256": "03af6397407543057acb67f7e6806d716748e0f40746a8e0ef5a7a2fe48dabe6"
+      "bytes": 72116,
+      "sha256": "bbee307c07243f33c8c73b1420b6822f038da721dcc550316ce4b992231f9cb4"
     },
     "新手指导手册.md": {
-      "bytes": 44974,
-      "sha256": "9c516c08328d00a6e9fe4289d0884744e14dd71e208e1d1b923ee9fe0d132159"
+      "bytes": 46155,
+      "sha256": "d782600891f2541fc21d294533d7435458c44356952d97bf8bf1c4d6fed056b3"
     },
     "准备环境.cmd": {
       "bytes": 208,
@@ -218,8 +221,8 @@
       "sha256": "fb5a057183289e9fdf4dd6a46a7017d262143f28276fae0abe43a72ef78051d0"
     },
     "apps/chassis/static/app.js": {
-      "bytes": 154794,
-      "sha256": "ea2e6b460de92d9a3accd091764c5b2435016baddc13ecbd5747a4dfb768a351"
+      "bytes": 159202,
+      "sha256": "55c5da9cda969ebde11ff74ef2e726b1aad80822acf432a0867e5bdabd8dc656"
     },
     "apps/chassis/static/i18n.js": {
       "bytes": 7351,
@@ -230,12 +233,12 @@
       "sha256": "60183db687b046c245178edb496f41c55b16c80d957848aa1811aa690839ff15"
     },
     "apps/chassis/static/locales.json": {
-      "bytes": 101803,
-      "sha256": "532fd4d1b2989a43797586add8cbabc32ce9465712108f307f46e2627f3a15f1"
+      "bytes": 102666,
+      "sha256": "6240fc80f46c8f79bb953aaca7df43163371adc79a44cbf2a1106fcd4b264c4d"
     },
     "apps/chassis/static/style.css": {
-      "bytes": 26433,
-      "sha256": "624c909782ba8e68ae898536f6bd2ab4cd4bd7489982c3bac1d26920a9a951bd"
+      "bytes": 27050,
+      "sha256": "127064f340683e6a31f167551684809409f9b88ea92d310ccdbd962a9df3b025"
     },
     "apps/chassis/telemetry.py": {
       "bytes": 2756,
@@ -354,20 +357,20 @@
       "sha256": "e1037e50f417b6a238d58c4150a8037a15b2fd8ea100600f276cfa1657edf865"
     },
     "apps/shell/app/app.js": {
-      "bytes": 90779,
-      "sha256": "fed033740ccce71520f242d483985645adfcd52343ae91a22d310dd33ff96b97"
+      "bytes": 94977,
+      "sha256": "6d4f5b1983ee182c9568dedd9e078a3acf4062138175c6d6f40a9d3c256cd084"
     },
     "apps/shell/app/i18n.js": {
-      "bytes": 47834,
-      "sha256": "1f3a750b5fa3fdd83a21793de8b391d2073a62c4b7bd84e8ae843bb44298a1ad"
+      "bytes": 48740,
+      "sha256": "05f2a632e04abb031b3747075262df2122562a55e5099dfbbd5272bcc2ef049c"
     },
     "apps/shell/app/index.html": {
-      "bytes": 16912,
-      "sha256": "98196a1c497f7d63d9f8004b6bc7d6a504c8a984c43ae85b72e3d800b0ae8251"
+      "bytes": 17645,
+      "sha256": "06d2fae622883b586edcf7bd8b3de76f68db1becd29dd2f5b856ab35854ba586"
     },
     "apps/shell/app/styles.css": {
-      "bytes": 26247,
-      "sha256": "5cdcd60392202188a90995edf301bb583681cb5ba19e36fcb0e1415eddcaea56"
+      "bytes": 26896,
+      "sha256": "d75ad1c0b87abbfeda7a667f3583ab8a039c56f9d6b1437d77dacab532700b31"
     },
     "apps/shell/config/site.json": {
       "bytes": 400,
@@ -4326,8 +4329,8 @@
       "sha256": "ff820a741e3a4053f16052796d22e71da24af1e626c6de34ae652b2a5b73c849"
     },
     "apps/tower/app/index.html": {
-      "bytes": 338459,
-      "sha256": "76ab71c7fe7ce38612f9a873bd12d1b3f71a0d191212eade88b57b10b79e4f13"
+      "bytes": 354782,
+      "sha256": "2255eeee9d21e250f834a25f63671e08ed54a8ea31e15300e4b4120061bec312"
     },
     "apps/tower/app/package.json": {
       "bytes": 119,
@@ -4378,20 +4381,20 @@
       "sha256": "e6847979aefdf35db4db80ca867a4b899a4361643fc4c7d92a97b88ee15b572b"
     },
     "apps/tower/docs/使用与迁移手册.html": {
-      "bytes": 53914,
-      "sha256": "f94e231fe024d105907a37d7adab682ccba7a4931cd288e403459e1d7554a9f5"
+      "bytes": 53919,
+      "sha256": "de0d06cee81af413b7865653aaa1be4d7f12b61bef0c2ec93502d798c9b06ab8"
     },
     "apps/tower/docs/使用与迁移手册.md": {
-      "bytes": 42778,
-      "sha256": "489e25e30a0b4b88ef6c29306c8db88cbce8cf57ef50f16389761e4df8f4be1a"
+      "bytes": 42783,
+      "sha256": "0139c925ca7cd4ce86208797e737f1bd3e7b47b5ee650f880af43e912167711e"
     },
     "apps/tower/docs/CM5网口导入.md": {
       "bytes": 3675,
       "sha256": "f9dda8d7e753028f7ee8c6a68f64fb7fd5d208140bb12961a859cc4639975c02"
     },
     "apps/tower/docs/i18n语言切换交接.md": {
-      "bytes": 7679,
-      "sha256": "ecdcd0cf13092bbc55ee9137efdefd73d6f90d15bb39f75ec738d35be7b88ce2"
+      "bytes": 7923,
+      "sha256": "70d3632149d321fc597b26be77ff9239e80be53c69d0d546bed96e4a71c0436a"
     },
     "apps/tower/docs/ThorLinkHub_SOP.docx": {
       "bytes": 38699,
@@ -9134,8 +9137,8 @@
       "sha256": "cdcbadbc9355580c0c8a9917ae08ec097673c26abb2a6f39a8b184224248b2f0"
     },
     "apps/tower/scripts/test_tower_console.py": {
-      "bytes": 84708,
-      "sha256": "30cb4e8ca15a80ce50961b7758c898bae7f7cfd2b315403222edceae576e50f8"
+      "bytes": 85723,
+      "sha256": "e6eab129b28552eb0d7171184a4259158b427183cded26cfd3905929fdb8d690"
     },
     "apps/tower/scripts/test_tower_data_snapshot.py": {
       "bytes": 19370,
@@ -9146,16 +9149,16 @@
       "sha256": "3cc82ed6842af73051635b24c6673d489ecf85887311238fc6f85b95c5077d62"
     },
     "apps/tower/scripts/thor_console_backend.py": {
-      "bytes": 194814,
-      "sha256": "74156d0c43c95e8fa55c14d73aa69aa3fefe38edd8357b3729f56f4b80b290a7"
+      "bytes": 212797,
+      "sha256": "33c35a6f30c27651c2e17f489a2242f4c961ab5d3da3f6cbd3b3b5061eeb9119"
     },
     "apps/tower/scripts/thor_container_ros.py": {
       "bytes": 11317,
       "sha256": "8aed61be9f658c8fb8acac87b9c268ea0901dd13b045a4b52009ef34368eaa99"
     },
     "apps/tower/scripts/tower_a23.py": {
-      "bytes": 22658,
-      "sha256": "60ee4c2ab53fe659900522164ddcf4523dc17f08feca8f9bf67c27f74091d903"
+      "bytes": 23132,
+      "sha256": "bd6bb3684f6d02e6250d492f23b267fb16c9baad98a499b84f14a0132a42e26b"
     },
     "apps/tower/scripts/tower_live.py": {
       "bytes": 2803,
@@ -9250,8 +9253,8 @@
       "sha256": "cf2dff60aadcf58099483512e14e47ed47eaf4b6c80ace2b1bba2e5849448474"
     },
     "platform/static/manual.js": {
-      "bytes": 26201,
-      "sha256": "5cac938f11c26bd61fa6c088ad31aebf82ad92cfca126372e379f81606e0cbf5"
+      "bytes": 28139,
+      "sha256": "e44db62bebb01d2f3b686f8e8ebdc874d95634891f0f74b9a2e0133404e3c69a"
     },
     "platform/static/robot-scene.js": {
       "bytes": 701154,
@@ -9318,8 +9321,8 @@
       "sha256": "ca2dba99b71843f49b257f102c2d2d6f37d41eb74e45f647e9a302713ba958aa"
     },
     "platform/unified_server.py": {
-      "bytes": 19305,
-      "sha256": "9103761e1039a4872f9fdd7652f726aa3f991a9f4a5de0fe5db7a3c3917e37dc"
+      "bytes": 19830,
+      "sha256": "870a9c870baecef3954664484a5df9c5eccba66a3adb63a3be59beab1b01d7ed"
     },
     "README.md": {
       "bytes": 10098,
@@ -9390,24 +9393,8 @@
       "sha256": "23cfe00d85253fc24064114b53300aeb2ebdb3aef313cddaead4f18398bf7afd"
     },
     "tests/verify_tower_portal_state.cjs": {
-      "bytes": 20764,
-      "sha256": "8cee12bca7360983b34f47f789f27ec65cc63b43cbd9fbfd571b1f532242461b"
+      "bytes": 21754,
+      "sha256": "0feec2c12ababc7c176882ab9adfa283913f1b0aa4900495b65a62e1bb1a6591"
     }
-  },
-  "checks": {
-    "exact_file_selection": true,
-    "utf8_names": true,
-    "source_sha256": true,
-    "tower_manifest_files": 1220,
-    "shell_manifest_files": 985,
-    "browser_workflows": 12,
-    "file_count": 2347,
-    "previous_package_present": true,
-    "previous_package_sha256": "f3dcb95a70cd9425137c5c33e5a7d5df6fc8703b1618fe8a57fff396d1af4acf"
-  },
-  "previous": {
-    "version": "1.4.3",
-    "archive": "全平台-v1.4.3.zip",
-    "sha256": "f3dcb95a70cd9425137c5c33e5a7d5df6fc8703b1618fe8a57fff396d1af4acf"
   }
 }

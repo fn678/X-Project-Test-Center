@@ -4,6 +4,10 @@ Release date: 2026-12-21
 
 ## Fixes
 
+- Added separate Chinese and English delivery packages; the English package
+  opens the Test Center in English by default.
+- Kept the existing Chinese / English / Deutsch selector and synchronization
+  across the Test Center, manual, and module pages.
 - Fixed the chassis report page showing a disabled directory picker when the
   unified portal reused an older chassis service.
 - Added a capability check before reusing a chassis service. The service must
@@ -17,15 +21,23 @@ Release date: 2026-12-21
 
 ## Verification Status
 
-The full package is `全平台-v1.4.4.zip`, with 740,406,789 bytes and SHA-256
-`4d12c36a0655a7b74fe6418d649857c63ff948c41074470ca0f77c941e546efd`.
+The Chinese package is `全平台-v1.4.4-中文.zip`, with 740,422,939 bytes and
+SHA-256 `9d7f6e4f61b828766f731a7b07b28f45aa22085e2fedccb2c16654cd2731b9bc`.
+The English package is `X-Project-Test-Center-v1.4.4-English.zip`, with
+740,480,128 bytes and SHA-256
+`5383774dc3d1fb7a34d733429a63192cd54bee1714650955189cf96f308ed09d`.
 
-- Full package manifest: 2,347 files; UTF-8 filenames and source hashes passed.
+- Chinese package manifest: 2,347 files; UTF-8 filenames and source hashes
+  passed.
+- The English package adds the English startup entry and README, defaults to
+  English, and retains the existing language switcher.
 - Tower manifest: 1,220 files.
 - Shell manifest: 985 files.
 - Browser workflows: 12/12 passed.
 - Chassis service compatibility: 2/2 passed.
 - Directory-picker browser assertion: passed.
+- Language synchronization: 5/5 passed.
+- Both package CRC, file-list, and SHA-256 checks passed.
 - The v1.4.3 previous-package relationship is recorded and verified.
 
 Automated checks used isolated services or sample data. They do not represent
