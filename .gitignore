@@ -1,0 +1,5 @@
+# Full migration packages are distributed as GitHub Release assets.
+*.zip
+*.7z
+*.tar
+*.tar.gz
