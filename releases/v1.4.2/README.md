@@ -18,4 +18,6 @@
 - `portal-v1.4.2.zip`：门户和应用覆盖更新包；
 - `portal-v1.4.2.manifest.json`：门户更新包清单。
 
+GitHub Release 中完整包和清单使用 ASCII 安全文件名 `x-project-test-center-v1.4.2.zip` 与 `x-project-test-center-v1.4.2.manifest.json`；文件内容和 SHA-256 与本地中文文件名版本一致。
+
 部署前请先校验完整包 SHA-256，再解压到本机可写目录，运行 `准备环境.cmd` 和 `检查环境.cmd`。
