@@ -16,12 +16,14 @@ The X Project Test Center unifies tower, shell, chassis, camera, and power-board
 
 | 版本 | 日期 | 状态 | 版本记录 |
 | --- | --- | --- | --- |
-| v1.4.4 | 2026-12-21 | 当前版本 | [版本目录](releases/v1.4.4/) |
-| v1.4.3 | 2026-12-21 | 紧邻上一版 | [版本目录](releases/v1.4.3/) · [GitHub Release](https://github.com/fn678/X-Project-Test-Center/releases/tag/v1.4.3) |
+| v1.4.6 | 2026-12-22 | 当前版本 | [版本目录](releases/v1.4.6/) |
+| v1.4.5 | 2026-12-22 | 紧邻上一版 | [版本目录](releases/v1.4.5/) |
+| v1.4.4 | 2026-12-21 | 历史记录 | [版本目录](releases/v1.4.4/) |
+| v1.4.3 | 2026-12-21 | 历史记录 | [版本目录](releases/v1.4.3/) · [GitHub Release](https://github.com/fn678/X-Project-Test-Center/releases/tag/v1.4.3) |
 | v1.4.2 | 2026-12-18 | 历史记录 | [版本目录](releases/v1.4.2/) · [GitHub Release](https://github.com/fn678/X-Project-Test-Center/releases/tag/v1.4.2) |
 | v1.4.1 | 2026-12-18 | 历史记录 | [版本目录](releases/v1.4.1/) · [GitHub Release](https://github.com/fn678/X-Project-Test-Center/releases/tag/v1.4.1) |
 
-每个版本目录均包含中文和英文变更声明、发布清单及 SHA-256 校验记录。v1.4.4 同时提供中文包和英文包；英文包只改变首次打开时的默认语言，仍保留中文 / English / Deutsch 切换。完整 ZIP 通过 GitHub Release 下载；Git 仓库只保存可审阅的说明、清单和变更记录。
+每个版本目录均包含中文和英文变更声明、发布清单及 SHA-256 校验记录。v1.4.5 和 v1.4.6 同时提供中文包和英文包；英文包只改变首次打开时的默认语言，仍保留中文 / English / Deutsch 切换。完整 ZIP 通过 GitHub Release 下载；Git 仓库只保存可审阅的说明、清单和变更记录。
 
 Each version directory contains Chinese and English change declarations, release manifests, and SHA-256 checksums. Full ZIP packages are distributed as GitHub Release assets; the Git repository keeps reviewable documentation and release metadata.
 
@@ -55,6 +57,20 @@ releases/
     CHANGELOG.zh-CN.md
     CHANGELOG.en.md
     manifest.json
+    SHA256SUMS.txt
+  v1.4.5/
+    README.md
+    CHANGELOG.zh-CN.md
+    CHANGELOG.en.md
+    manifest.json
+    manifest.en.json
+    SHA256SUMS.txt
+  v1.4.6/
+    README.md
+    CHANGELOG.zh-CN.md
+    CHANGELOG.en.md
+    manifest.json
+    manifest.en.json
     SHA256SUMS.txt
 ```
 
