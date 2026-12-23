@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "version": "1.4.7",
+  "archive": "X-Project-Test-Center-v1.4.7-English.zip",
+  "files": 2387,
+  "bytes": 894235924,
+  "sha256": "3cfce0d41fdc5bacc54ba8a1af0ee064dc397ee832226c9a7df345e623034585",
+  "crc": "passed",
+  "per_file_sha256": "passed",
+  "utf8_paths": "passed",
+  "source_snapshot": "matched",
+  "entry": "Start-X-Project-Test-Center.cmd",
+  "tower_build": "2.0.1+2026.12.23-portal.1.4.7"
+}

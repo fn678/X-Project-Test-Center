@@ -1,0 +1,7 @@
+be2ac7a733f977d6647ce80f6246ae17227b330b414423a50ae306a057beb918  全平台-v1.4.7-中文.manifest.json
+c6b0abf8eef9198896b5896fb601c4e91f9d3f7b6fdb0e4aa15533fdef9bf14f  全平台-v1.4.7-中文.verification.json
+b5300ebe39828d9da3a9a91afd49accff432e4fb1219cd6a404d4c6440fcf0dc  全平台-v1.4.7-中文.zip
+929cfc411484de92d3c36d980a5cac8e7ecb9c66c783d43426a6a93d00da9d17  release-verification.json
+bc8394ed53a15c30dff4f352a9fe0211cb690da80bf196b3066d1dd118a694cf  X-Project-Test-Center-v1.4.7-English.manifest.json
+f20fbf01afc1e216895500f12b87069d2cd6d5e0ae8c54ac6a273676e88c354e  X-Project-Test-Center-v1.4.7-English.verification.json
+3cfce0d41fdc5bacc54ba8a1af0ee064dc397ee832226c9a7df345e623034585  X-Project-Test-Center-v1.4.7-English.zip

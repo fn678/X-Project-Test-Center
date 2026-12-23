@@ -1,0 +1,48 @@
+{
+  "version": "1.4.7",
+  "date": "2026-12-23",
+  "passed": true,
+  "source": "accepted development mother copy",
+  "tests": {
+    "tower_python": {"run": 347, "passed": 339, "skipped": 8, "failed": 0, "skip_reason": "native Bash/GNU timeout unavailable on Windows"},
+    "tower_frontend_files": {"passed": 13, "failed": 0},
+    "tower_requirements": {"passed": 5, "failed": 0},
+    "platform_python": {"passed": 37, "failed": 0},
+    "browser_workflows": {"passed": 12, "javascript_errors": 0},
+    "tower_source_self_test": "passed",
+    "shell_relocation_self_test": {"passed": true, "manifest_files": 985}
+  },
+  "isolated_runtime": {
+    "gateway_version": "1.4.7",
+    "tower_version": "2.0.1",
+    "tower_build": "2.0.1+2026.12.23-portal.1.4.7",
+    "source_sha256": "1634152e3facf80275d914c9ce41d8f1a9bca9787caa33ecebb2eb3f605a6882",
+    "disk_source_sha256": "1634152e3facf80275d914c9ce41d8f1a9bca9787caa33ecebb2eb3f605a6882",
+    "restart_required": false,
+    "test_services_stopped": true
+  },
+  "archives": [
+    {
+      "file": "全平台-v1.4.7-中文.zip",
+      "bytes": 894174796,
+      "files": 2382,
+      "sha256": "b5300ebe39828d9da3a9a91afd49accff432e4fb1219cd6a404d4c6440fcf0dc",
+      "crc": "passed",
+      "per_file_sha256": "passed",
+      "utf8_paths": "passed",
+      "source_snapshot": "matched"
+    },
+    {
+      "file": "X-Project-Test-Center-v1.4.7-English.zip",
+      "bytes": 894235924,
+      "files": 2387,
+      "sha256": "3cfce0d41fdc5bacc54ba8a1af0ee064dc397ee832226c9a7df345e623034585",
+      "crc": "passed",
+      "per_file_sha256": "passed",
+      "utf8_paths": "passed",
+      "source_snapshot": "matched"
+    }
+  ],
+  "real_device_actions": false,
+  "historical_packages_overwritten": false
+}

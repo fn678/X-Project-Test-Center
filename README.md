@@ -10,20 +10,21 @@ The X Project Test Center unifies tower, shell, chassis, camera, and power-board
 - 在测试中心统一切换中文、English、Deutsch；
 - 生成中文、English、Deutsch 测试报告，支持指定本地目录、历史预览、下载和清理；
 - 支持离线部署、换机自检和版本清单校验；
-- 通过本地 GitHub Release 资产分发完整换机包，避免把大型二进制文件写入 Git 历史。
+- 通过 GitHub Release 资产分发完整换机包，避免把大型二进制文件写入 Git 历史。
 
 ## 版本与发布 | Releases
 
 | 版本 | 日期 | 状态 | 版本记录 |
 | --- | --- | --- | --- |
-| v1.4.6 | 2026-12-22 | 当前版本 | [版本目录](releases/v1.4.6/) |
-| v1.4.5 | 2026-12-22 | 紧邻上一版 | [版本目录](releases/v1.4.5/) |
+| v1.4.7 | 2026-12-23 | 当前版本 | [版本目录](releases/v1.4.7/) · [下载](https://github.com/fn678/X-Project-Test-Center/releases/tag/v1.4.7) |
+| v1.4.6 | 2026-12-22 | 上一版记录，回退校验见 v1.4.7 | [版本目录](releases/v1.4.6/) |
+| v1.4.5 | 2026-12-22 | 历史记录 | [版本目录](releases/v1.4.5/) |
 | v1.4.4 | 2026-12-21 | 历史记录 | [版本目录](releases/v1.4.4/) |
 | v1.4.3 | 2026-12-21 | 历史记录 | [版本目录](releases/v1.4.3/) · [GitHub Release](https://github.com/fn678/X-Project-Test-Center/releases/tag/v1.4.3) |
 | v1.4.2 | 2026-12-18 | 历史记录 | [版本目录](releases/v1.4.2/) · [GitHub Release](https://github.com/fn678/X-Project-Test-Center/releases/tag/v1.4.2) |
 | v1.4.1 | 2026-12-18 | 历史记录 | [版本目录](releases/v1.4.1/) · [GitHub Release](https://github.com/fn678/X-Project-Test-Center/releases/tag/v1.4.1) |
 
-每个版本目录均包含中文和英文变更声明、发布清单及 SHA-256 校验记录。v1.4.5 和 v1.4.6 同时提供中文包和英文包；英文包只改变首次打开时的默认语言，仍保留中文 / English / Deutsch 切换。完整 ZIP 通过 GitHub Release 下载；Git 仓库只保存可审阅的说明、清单和变更记录。
+每个版本目录均包含中文和英文变更声明、发布清单及 SHA-256 校验记录。v1.4.7 提供中文和英文完整包，英文包仅将默认语言设为 English，保留中文 / English / Deutsch 切换。完整 ZIP 通过 GitHub Release 下载；Git 仓库保存可审阅的说明、清单和变更记录。v1.4.4–v1.4.6 的历史目录不代表它们已经上传为 GitHub Release。
 
 Each version directory contains Chinese and English change declarations, release manifests, and SHA-256 checksums. Full ZIP packages are distributed as GitHub Release assets; the Git repository keeps reviewable documentation and release metadata.
 
@@ -71,6 +72,14 @@ releases/
     CHANGELOG.en.md
     manifest.json
     manifest.en.json
+    SHA256SUMS.txt
+  v1.4.7/
+    README.md
+    CHANGELOG.zh-CN.md
+    CHANGELOG.en.md
+    manifest.json
+    manifest.en.json
+    release-verification.json
     SHA256SUMS.txt
 ```
 

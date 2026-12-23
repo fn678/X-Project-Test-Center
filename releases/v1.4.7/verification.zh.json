@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "version": "1.4.7",
+  "archive": "全平台-v1.4.7-中文.zip",
+  "files": 2382,
+  "bytes": 894174796,
+  "sha256": "b5300ebe39828d9da3a9a91afd49accff432e4fb1219cd6a404d4c6440fcf0dc",
+  "crc": "passed",
+  "per_file_sha256": "passed",
+  "utf8_paths": "passed",
+  "source_snapshot": "matched",
+  "entry": "启动全平台.cmd",
+  "tower_build": "2.0.1+2026.12.23-portal.1.4.7"
+}
