@@ -31,6 +31,10 @@ English SHA-256:
 
 The English edition defaults to English and retains the existing language selector. Both editions share identical application files; the English edition adds four English-named launchers and an English readme.
 
+GitHub 会改写非 ASCII 资产名，因此远端中文版使用 `X-Project-Test-Center-v1.4.7-Chinese.zip`，配套清单和校验记录使用同一 `Chinese` 前缀。本地正式目录保留原中文文件名；两种名称指向相同文件内容，SHA-256 不变，校验和文件列出两套名称。
+
+GitHub's Chinese-edition assets use the ASCII name `X-Project-Test-Center-v1.4.7-Chinese.zip` and matching sidecars. These are identical to the locally named Chinese files; checksums cover both names.
+
 完整解压后，中文依次运行 `准备环境.cmd`、`检查环境.cmd`、`启动全平台.cmd`；英文对应 `Prepare-Environment.cmd`、`Check-Environment.cmd`、`Start-X-Project-Test-Center.cmd`。新电脑需要安装包含 pip、venv、Tcl/Tk 的 64 位 Python 3.10–3.15。首次依赖安装需要网络或兼容的离线 wheel 集。详细步骤见包内新手手册。
 
 ## 变更与验证 / Changes and validation
